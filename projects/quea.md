@@ -6,7 +6,7 @@
 
 建立可驗證的開發 workflow：需求確認 → 功能與畫面元件探索 → 測試案例草擬與審閱 → Playwright 執行 → 證據與報告 → 追溯與缺口分析。
 
-- Repository：待補
+- Repository：[https://github.com/willy50414z/quae.git](https://github.com/willy50414z/quae.git)
 - 驗證環境：獨立 E2E 環境，不包含第三方服務串接與驗證碼。
 - 模型限制：僅使用本機 Strata（OpenAI 相容 API），不呼叫雲端模型或服務。
 
